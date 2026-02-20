@@ -21,12 +21,14 @@ Desde Buenos Aires, con la mirada puesta en oportunidades remotas e internaciona
   - Scripts de automatización para levantar entornos de desarrollo  
   - Objetivo: modernizar y desplegar en la nube con CI/CD
 
+---
 
 ##  Objetivos
 - Modernizar proyectos legacy aplicando arquitecturas limpias y pipelines de CI/CD.  
 - Construir un portfolio sólido que combine .NET, Next.js y bases de datos modernas.  
 - Posicionarme para roles remotos o internacionales en desarrollo de software.  
 
+---
 
 ##  Contacto
 - GitHub: [github.com/guillermo-vicente](https://github.com/guillermo-vicente)  
