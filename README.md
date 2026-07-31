@@ -32,4 +32,4 @@ Desde Buenos Aires, con la mirada puesta en oportunidades remotas e internaciona
 
 ##  Contacto
 - GitHub: [github.com/guillermo-vicente](https://github.com/guillermo-vicente)  
-- Correo: guillermo.vicente@istea.com.ar
+- Correo: vicente.guillermo@gmail.com
